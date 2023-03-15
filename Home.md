@@ -12,7 +12,7 @@ where,
 ## Create a new annotation batch
 Use the following command to create a new batch of sentences to be annotated. The command will query an Elasticsearch instance to retrieve appropriate sentences for the annotation project based on the specified Biolink association.
 ```
-docker run --rm -v [path_to_repo]:/home/input ucdenverccp/elastic2brat:0.1 batch -b [biolink_association] -a [annotator] -n [sentence_count] -u [elastic_url] -p [elastic_port] -k [elastic_api_key] -s [subject-idf-threshold] -o [object-idf-threshold]
+docker run --rm -v [path_to_repo]:/home/input ucdenverccp/elastic2brat:0.2 batch -b [biolink_association] -a [annotator] -n [sentence_count] -u [elastic_url] -p [elastic_port] -k [elastic_api_key] -s [subject-idf-threshold] -o [object-idf-threshold]
 ```
 where,
 * [path_to_repo] is the local base path to this `translator-relation-extraction` git repository
